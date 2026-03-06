@@ -1,0 +1,15 @@
+node_modules/
+backend/lib
+backend/lib/*
+backend/bin
+backend/bin/*
+backend/lib64
+backend/lib64/*
+backend/*.cfg
+backend/__pycache__
+backend/uploads
+backend/profile_pictures
+backend/decrypted
+backend/king
+frontend/dist/
+frontend/.vercel
